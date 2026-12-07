@@ -1,0 +1,83 @@
+{
+  "openzfs_version": "2.2.2-0ubuntu9",
+  "kernel": {
+    "architecture": "riscv64",
+    "release": "6.6.0-tps",
+    "build_marker": "#2 SMP Fri Aug 14 11:40:44 UTC 2026",
+    "config_sha256": "5bd4a544ed2c0c58c5259bc29bf302dd187cb595513227a7a3fab961b4045f17",
+    "fit_sha256": "11e8b5016340c0f04faf0d521a30de1779921bf04d99a5bc3159d06bcc3f0376",
+    "rebuilt_module_symvers_sha256": "dbf8fa6e55493571baa55145bb93b811ce85690145796f25d123726687ee3720",
+    "vermagic": "6.6.0-tps SMP mod_unload riscv"
+  },
+  "bsp_archive": {
+    "name": "kernel_20260811_151157.zip",
+    "sha256": "76df5a3daae85896f3858c19c8987972b824c17bcf7f389827da70a10dd4bb40"
+  },
+  "workshop_linux_amd64_image": "sha256:7409fcfecd7476f6fcb90e1bc17575948400f3478ed7a7a14f608b2ad7802ffd",
+  "modules": {
+    "spl": {
+      "sha256": "89620d1bc8433f7d720fda72419661cc4a4cb52292195180a1885c51481f817a",
+      "depends": ""
+    },
+    "zfs": {
+      "sha256": "6e50e77664aaadd0b4ee1b227b71972e1c675f2060f294f6fe616cd269238267",
+      "depends": "spl"
+    }
+  },
+  "packages": [
+    {
+      "name": "zfsutils-linux",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "riscv64",
+      "path": "userland/zfsutils-linux_2.2.2-0ubuntu9_riscv64.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/main/z/zfs-linux/zfsutils-linux_2.2.2-0ubuntu9_riscv64.deb",
+      "sha256": "f1cb377eaef4a6db11e584179c103bdd5be4ca40c80202f61b9eecf2cf6c5509"
+    },
+    {
+      "name": "libnvpair3linux",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "riscv64",
+      "path": "userland/libnvpair3linux_2.2.2-0ubuntu9_riscv64.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/main/z/zfs-linux/libnvpair3linux_2.2.2-0ubuntu9_riscv64.deb",
+      "sha256": "ca3bc5735c63283598c7ac9b31590449ccd4175000f15cd5ad7ce258016cab7c"
+    },
+    {
+      "name": "libuutil3linux",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "riscv64",
+      "path": "userland/libuutil3linux_2.2.2-0ubuntu9_riscv64.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/main/z/zfs-linux/libuutil3linux_2.2.2-0ubuntu9_riscv64.deb",
+      "sha256": "b51860c8b26b4e149bee3f2f498dc1af1cdd2746cf469725321b6be932fba512"
+    },
+    {
+      "name": "libzfs4linux",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "riscv64",
+      "path": "userland/libzfs4linux_2.2.2-0ubuntu9_riscv64.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/main/z/zfs-linux/libzfs4linux_2.2.2-0ubuntu9_riscv64.deb",
+      "sha256": "c307ebd1e24a92fa8be15bfd7e25ce52dea9487189dc32ba92e22ec66c5824ee"
+    },
+    {
+      "name": "libzpool5linux",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "riscv64",
+      "path": "userland/libzpool5linux_2.2.2-0ubuntu9_riscv64.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/main/z/zfs-linux/libzpool5linux_2.2.2-0ubuntu9_riscv64.deb",
+      "sha256": "93419be0405abf1db7c961d54e14993df9e8923f325443f9db3caf4f3db49b6f"
+    },
+    {
+      "name": "zfs-dkms",
+      "version": "2.2.2-0ubuntu9",
+      "architecture": "all",
+      "path": "source/zfs-dkms_2.2.2-0ubuntu9_all.deb",
+      "repository": "Ubuntu Noble ports archive via mirrors.aliyun.com",
+      "repository_path": "pool/universe/z/zfs-linux/zfs-dkms_2.2.2-0ubuntu9_all.deb",
+      "sha256": "a525ce1c9baaebc2d8aaef025e3f9c4463a6bcf7e7b31246bf2393cec01f3547"
+    }
+  ]
+}

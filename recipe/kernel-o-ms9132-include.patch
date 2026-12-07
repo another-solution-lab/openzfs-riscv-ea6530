@@ -1,0 +1,10 @@
+--- a/drivers/video/fbdev/ms9132/Makefile
++++ b/drivers/video/fbdev/ms9132/Makefile
+@@ -7,5 +7,5 @@
+     usb_hal/usb_hal_sysfs.o \
+     usb_hal/usb_hal_thread.o
+ 
+-ccflags-y += -Idrivers/video/fbdev/ms9132/fbdev
+-ccflags-y += -Idrivers/video/fbdev/ms9132/usb_hal
++ccflags-y += -I$(srctree)/$(src)/fbdev
++ccflags-y += -I$(srctree)/$(src)/usb_hal

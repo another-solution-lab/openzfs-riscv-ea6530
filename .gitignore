@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+*.tar.gz
+*.tar.gz.sha256
+userland/
+source/
